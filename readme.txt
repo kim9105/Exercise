@@ -1,1 +1,1 @@
-i love analog
+i love digital (ifrit vai bolse :)))
